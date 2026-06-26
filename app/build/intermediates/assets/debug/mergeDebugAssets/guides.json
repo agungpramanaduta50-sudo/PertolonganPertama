@@ -1,0 +1,61 @@
+[
+  {
+    "id": "luka_terbuka",
+    "title": "Luka Terbuka",
+    "category": "Luka",
+    "steps": [
+      "Cuci tangan dengan sabun.",
+      "Hentikan pendarahan dengan menekan luka menggunakan kain bersih.",
+      "Bersihkan luka dengan air bersih yang mengalir.",
+      "Oleskan antiseptik jika ada.",
+      "Tutup luka dengan perban steril."
+    ]
+  },
+  {
+    "id": "mimisan",
+    "title": "Mimisan",
+    "category": "Pendarahan",
+    "steps": [
+      "Duduk tegak dan condongkan tubuh ke depan.",
+      "Pencet cuping hidung selama 10-15 menit.",
+      "Bernapaslah melalui mulut.",
+      "Jangan berbaring atau mendongak ke belakang.",
+      "Jika pendarahan tidak berhenti setelah 20 menit, cari bantuan medis."
+    ]
+  },
+  {
+    "id": "luka_bakar",
+    "title": "Luka Bakar",
+    "category": "Luka",
+    "steps": [
+      "Jauhkan korban dari sumber panas.",
+      "Aliri area luka bakar dengan air sejuk (bukan es) selama 10-20 menit.",
+      "Lepaskan perhiasan atau pakaian ketat di sekitar luka sebelum membengkak.",
+      "Tutup luka bakar dengan kain bersih dan tidak menempel.",
+      "Jangan pecahkan lepuhan kulit."
+    ]
+  },
+  {
+    "id": "tersedak",
+    "title": "Tersedak (Dewasa)",
+    "category": "Pernapasan",
+    "steps": [
+      "Tanyakan 'Apakah kamu tersedak?' Jika dia tidak bisa menjawab atau batuk, segera tolong.",
+      "Berikan 5 tepukan kuat di punggung (di antara tulang belikat).",
+      "Jika belum berhasil, lakukan Manuver Heimlich (5 hentakan perut).",
+      "Ulangi tepukan punggung dan hentakan perut sampai sumbatan keluar."
+    ]
+  },
+  {
+    "id": "pingsan",
+    "title": "Pingsan",
+    "category": "Kesadaran",
+    "steps": [
+      "Baringkan korban di tempat teduh dan aman.",
+      "Tinggikan kaki korban sekitar 30 cm dari permukaan tanah.",
+      "Longgarkan pakaian yang ketat (kerah baju, ikat pinggang).",
+      "Jika korban tidak bernapas, segera lakukan RJP (Resusitasi Jantung Paru).",
+      "Jika belum sadar lebih dari 1 menit, hubungi ambulans."
+    ]
+  }
+]
